@@ -30,7 +30,10 @@ Neste projeto, realizei simulações práticas para entender como funcionam ataq
 * **O que foi feito:** *aprendi que utilizando o enum4linux eu posso ver os usuarios que o sistema possui, e assim criar uma lista de usuarios, e uma lista de senhas comumns/faceis pra tentar acesso silencioso sem bloquear o acesso, com o medusa pra utilzar varias senhas em um unico login em um intervalo de tempo para nao bloquear e acionar a seguranca do sistema, assim conseguindo acesso ao smb via smbclient. *
 * **Resultado:** *consegui acesso ao smbclient, podendo baixar arquivos ou ver as transferencias do sistema.*
 
-*(print SMB aqui)*
+<img width="1251" height="794" alt="image" src="https://github.com/user-attachments/assets/113c8c74-fccf-4bff-8cf2-10bb2f55d722" />
+<img width="1170" height="240" alt="image" src="https://github.com/user-attachments/assets/7970c6b0-ef0d-4324-a995-a546ed99d910" />
+<img width="1260" height="752" alt="image" src="https://github.com/user-attachments/assets/7d50f886-da25-4d2a-a21e-5ffcdeb99599" />
+
 
 ---
 
