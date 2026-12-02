@@ -22,7 +22,7 @@ Neste projeto, realizei simulações práticas para entender como funcionam ataq
 * **O que foi feito:** *acessei um site de formulario 192.168.56.102/dvwa/login.http , e nesse formulario tinha uma requisiçao de login e senha, e usando o f12 no navegador conseguia abrir o modo de desenvolvedor pra entender oque acontecia caso errase e pra onde ia as request, assim criando uma simulacao de wordlists utilizando o medusa pra acessar o link do site em http e testar os usuarios e senhas.*
 * **Resultado:** *tive problemas, pois mesmo tentando diversas vezes ele dava infinitos usuarios e senha corretos, no terminal mas nunca o certo pro acesso do site, nao sei se foi devido a minha userlist, e passwdlist ser longa, mas tive problemas com esse metodo.*
 
-*(prints dwva aqui )*
+ <img width="1897" height="888" alt="image" src="https://github.com/user-attachments/assets/867aac9f-e436-4406-8b00-429e9245f219" />
 
 ---
 
