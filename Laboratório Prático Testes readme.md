@@ -12,7 +12,8 @@ Neste projeto, realizei simulações práticas para entender como funcionam ataq
 * **O que foi feito:** *Primeiro, enviei pacotes pro ip (`192.168.56.102`), pra testar a resposta da maquina, e apos isso utulizei do nmap, pra descobrir quais portas estavam abertas, e simulando uma lista de usarios e senhas utilizei o medusa no ip no servico ftp pra descobrir o acesso a o usuario e senha da maquina.*
 * **Resultado:** *Consegui acessar o sistema e utilizar comandos basicos como cd,ls,mkdir,porem nao consegui usar o cat pra ler txt e nem o nano.*
 
-*(print ftp aqui)*
+*(<img width="796" height="257" alt="image" src="https://github.com/user-attachments/assets/c294b38e-9b34-4eb1-8c0e-5e0a21210f9a" />
+)*
 
 ---
 
