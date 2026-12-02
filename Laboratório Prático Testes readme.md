@@ -1,0 +1,38 @@
+# 🛡️ Laboratório Prático: Testes de Autenticação e Enumeração
+
+> **Aviso:** Projeto feito em ambiente de laboratório apenas para fins de estudo em Segurança da Informação.
+
+## 📌 O que eu fiz neste laboratório
+
+Neste projeto, realizei simulações práticas para entender como funcionam ataques de senhas e como proteger os sistemas contra eles, alem de que entender ainda mais que a maior falha da cyberseguranca é o ser humano.
+
+---
+
+### 1. Ataque de Força Bruta em FTP
+* **O que foi feito:** *Primeiro, enviei pacotes pro ip (`192.168.56.102`), pra testar a resposta da maquina, e apos isso utulizei do nmap, pra descobrir quais portas estavam abertas, e simulando uma lista de usarios e senhas utilizei o medusa no ip no servico ftp pra descobrir o acesso a o usuario e senha da maquina.*
+* **Resultado:** *Consegui acessar o sistema e utilizar comandos basicos como cd,ls,mkdir,porem nao consegui usar o cat pra ler txt e nem o nano.*
+
+*(print ftp aqui)*
+
+---
+
+### 2. Automação de Tentativas em Formulário Web (DVWA)
+* **O que foi feito:** *acessei um site de formulario 192.168.56.102/dvwa/login.http , e nesse formulario tinha uma requisiçao de login e senha, e usando o f12 no navegador conseguia abrir o modo de desenvolvedor pra entender oque acontecia caso errase e pra onde ia as request, assim criando uma simulacao de wordlists utilizando o medusa pra acessar o link do site em http e testar os usuarios e senhas.*
+* **Resultado:** *tive problemas, pois mesmo tentando diversas vezes ele dava infinitos usuarios e senha corretos, no terminal mas nunca o certo pro acesso do site, nao sei se foi devido a minha userlist, e passwdlist ser longa, mas tive problemas com esse metodo.*
+
+*(prints dwva aqui )*
+
+---
+
+### 3. Enumeração e Password Spraying em SMB
+* **O que foi feito:** *aprendi que utilizando o enum4linux eu posso ver os usuarios que o sistema possui, e assim criar uma lista de usuarios, e uma lista de senhas comumns/faceis pra tentar acesso silencioso sem bloquear o acesso, com o medusa pra utilzar varias senhas em um unico login em um intervalo de tempo para nao bloquear e acionar a seguranca do sistema, assim conseguindo acesso ao smb via smbclient. *
+* **Resultado:** *consegui acesso ao smbclient, podendo baixar arquivos ou ver as transferencias do sistema.*
+
+*(print SMB aqui)*
+
+---
+
+## 🔒 Como proteger (Mitigação)
+* Usar senhas fortes e diferentes para cada serviço.
+* Limitar o número de tentativas de login erradas (bloqueio temporário ou CAPTCHA).
+* Desativar serviços antigos ou acessos sem senha (como login anônimo no FTP e SMB).
